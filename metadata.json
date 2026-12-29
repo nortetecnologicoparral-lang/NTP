@@ -1,0 +1,6 @@
+{
+  "name": "NTP — Norte Tecnología Parral",
+  "description": "Páginas web, menús digitales y catálogos personalizados para negocios en Parral, Chihuahua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
